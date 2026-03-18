@@ -1,0 +1,18 @@
+case:
+  template: cases/highfi/template
+  geometry:
+    width_m: 0.15
+    height_m: 1.0
+    depth_m: 0.1
+    cells: [60, 240, 8]
+  runtime:
+    end_time_s: 120
+    delta_t_s: 0.0025
+    write_interval_s: 10
+    averaging_start_s: 40
+  execution:
+    cores: 8
+    run_allowed_in_current_stage: false
+  advanced_options:
+    pbm_path: prepare_only
+    species_or_mass_transfer: prepare_only

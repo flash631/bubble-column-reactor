@@ -1,0 +1,24 @@
+case:
+  template: cases/lowfi/base
+  geometry:
+    width_m: 0.10
+    height_m: 0.50
+    depth_m: 0.05
+    cells: [20, 100, 1]
+  runtime:
+    end_time_s: 120
+    delta_t_s: 0.005
+    write_interval_s: 10
+    averaging_start_s: 60
+  physics:
+    phases: [air, water]
+    diameter_model: isothermal
+    distributor_hole_diameter_m: 0.0002
+    baseline_bubble_diameter_m: 0.0012
+    novel_bubble_diameter_m: 0.0009
+    superficial_gas_velocity_m_per_s: 0.002
+  model_ladder:
+    baseline: drag_only_schiller_naumann
+    corrected_baseline: full_liquid_benchmark_case
+    improved_fixed_model: ishii_zuber_plus_lift
+    novel_method: regime_aware_adaptive_closure

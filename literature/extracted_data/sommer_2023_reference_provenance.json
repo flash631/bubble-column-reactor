@@ -1,0 +1,102 @@
+{
+  "dataset_name": "sommer_rodare_2023_two_phase_t1",
+  "source_classification": "experimental benchmark",
+  "source_record": {
+    "repository": "RODARE",
+    "record_id": 2176,
+    "doi": "10.14278/rodare.2176",
+    "title": "Hydrodynamics in a bubble column \u2013 Part 1: Two-phase flow",
+    "record_url": "https://rodare.hzdr.de/record/2176",
+    "related_article_doi": "10.1002/ceat.202300130"
+  },
+  "matched_case": {
+    "case_id": "T1_Jg_2_Di_200",
+    "superficial_gas_velocity_m_per_s": 0.002,
+    "nominal_distributor_diameter_m": 0.0002
+  },
+  "datasets": [
+    {
+      "file": "sommer_2023_t1_gas_holdup_z0p10.csv",
+      "observable": "cross_column_gas_holdup_profile",
+      "classification": "experimental benchmark",
+      "plane_coordinate_m": 0.1,
+      "axis_units": {
+        "x_m": "m",
+        "gas_holdup": "-",
+        "gas_holdup_uncertainty": "-",
+        "bubble_rise_velocity_m_per_s": "m/s",
+        "bubble_rise_velocity_uncertainty_m_per_s": "m/s"
+      },
+      "method": "Direct extract from RODARE T1_Jg_2_Di_200 / Z_100 Gas_Eg_ub_over_x.csv."
+    },
+    {
+      "file": "sommer_2023_t1_gas_holdup_z0p25.csv",
+      "observable": "cross_column_gas_holdup_profile",
+      "classification": "experimental benchmark",
+      "plane_coordinate_m": 0.25,
+      "axis_units": {
+        "x_m": "m",
+        "gas_holdup": "-",
+        "gas_holdup_uncertainty": "-",
+        "bubble_rise_velocity_m_per_s": "m/s",
+        "bubble_rise_velocity_uncertainty_m_per_s": "m/s"
+      },
+      "method": "Direct extract from RODARE T1_Jg_2_Di_200 / Z_250 Gas_Eg_ub_over_x.csv."
+    },
+    {
+      "file": "sommer_2023_t1_gas_holdup_z0p40.csv",
+      "observable": "cross_column_gas_holdup_profile",
+      "classification": "experimental benchmark",
+      "plane_coordinate_m": 0.4,
+      "axis_units": {
+        "x_m": "m",
+        "gas_holdup": "-",
+        "gas_holdup_uncertainty": "-",
+        "bubble_rise_velocity_m_per_s": "m/s",
+        "bubble_rise_velocity_uncertainty_m_per_s": "m/s"
+      },
+      "method": "Direct extract from RODARE T1_Jg_2_Di_200 / Z_400 Gas_Eg_ub_over_x.csv."
+    },
+    {
+      "file": "sommer_2023_t1_liquid_velocity_z0p10.csv",
+      "observable": "cross_column_liquid_axial_velocity_profile",
+      "classification": "experimental benchmark",
+      "plane_coordinate_m": 0.1,
+      "axis_units": {
+        "x_m": "m",
+        "liquid_velocity_m_per_s": "m/s",
+        "liquid_velocity_uncertainty_m_per_s": "m/s"
+      },
+      "method": "Direct extract from RODARE T1_Jg_2_Di_200 / Z_100 Liquid_v_z_over_x.csv."
+    },
+    {
+      "file": "sommer_2023_t1_liquid_velocity_z0p25.csv",
+      "observable": "cross_column_liquid_axial_velocity_profile",
+      "classification": "experimental benchmark",
+      "plane_coordinate_m": 0.25,
+      "axis_units": {
+        "x_m": "m",
+        "liquid_velocity_m_per_s": "m/s",
+        "liquid_velocity_uncertainty_m_per_s": "m/s"
+      },
+      "method": "Direct extract from RODARE T1_Jg_2_Di_200 / Z_250 Liquid_v_z_over_x.csv."
+    },
+    {
+      "file": "sommer_2023_t1_liquid_velocity_z0p40.csv",
+      "observable": "cross_column_liquid_axial_velocity_profile",
+      "classification": "experimental benchmark",
+      "plane_coordinate_m": 0.4,
+      "axis_units": {
+        "x_m": "m",
+        "liquid_velocity_m_per_s": "m/s",
+        "liquid_velocity_uncertainty_m_per_s": "m/s"
+      },
+      "method": "Direct extract from RODARE T1_Jg_2_Di_200 / Z_400 Liquid_v_z_over_x.csv."
+    }
+  ],
+  "notes": [
+    "The RODARE archive is treated as the primary experimental validation source for local gas holdup and liquid axial velocity.",
+    "Gas holdup values are converted from reported percent units to void-fraction units by dividing by 100.",
+    "The present report uses the z = 0.25 m and z = 0.40 m planes as the primary direct comparison basis because those planes match the available current CFD sample sections and provide stronger mid-column coverage."
+  ]
+}

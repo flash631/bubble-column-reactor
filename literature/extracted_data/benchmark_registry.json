@@ -1,0 +1,131 @@
+{
+  "primary_direct_experimental_profiles": [
+    {
+      "dataset_id": "sommer_2023_t1_gas_z0p25",
+      "profile_key": "gas_holdup_z0p25",
+      "sample_section_name": "crossSection_y0p25",
+      "reference_file": "sommer_2023_t1_gas_holdup_z0p25.csv",
+      "reference_field": "gas_holdup",
+      "uncertainty_field": "gas_holdup_uncertainty",
+      "observable_group": "gas_holdup_profile",
+      "classification": "experimental benchmark",
+      "plane_coordinate_m": 0.25,
+      "plane_label": "z = 0.25 m",
+      "reference_label": "Sommer et al. RODARE T1 experimental gas holdup (z = 0.25 m)"
+    },
+    {
+      "dataset_id": "sommer_2023_t1_liquid_z0p25",
+      "profile_key": "liquid_velocity_z0p25",
+      "sample_section_name": "crossSection_y0p25",
+      "reference_file": "sommer_2023_t1_liquid_velocity_z0p25.csv",
+      "reference_field": "liquid_velocity_m_per_s",
+      "uncertainty_field": "liquid_velocity_uncertainty_m_per_s",
+      "observable_group": "liquid_velocity_profile",
+      "classification": "experimental benchmark",
+      "plane_coordinate_m": 0.25,
+      "plane_label": "z = 0.25 m",
+      "reference_label": "Sommer et al. RODARE T1 experimental liquid velocity (z = 0.25 m)"
+    },
+    {
+      "dataset_id": "sommer_2023_t1_gas_z0p40",
+      "profile_key": "gas_holdup_z0p40",
+      "sample_section_name": "crossSection_y0p40",
+      "reference_file": "sommer_2023_t1_gas_holdup_z0p40.csv",
+      "reference_field": "gas_holdup",
+      "uncertainty_field": "gas_holdup_uncertainty",
+      "observable_group": "gas_holdup_profile",
+      "classification": "experimental benchmark",
+      "plane_coordinate_m": 0.4,
+      "plane_label": "z = 0.40 m",
+      "reference_label": "Sommer et al. RODARE T1 experimental gas holdup (z = 0.40 m)"
+    },
+    {
+      "dataset_id": "sommer_2023_t1_liquid_z0p40",
+      "profile_key": "liquid_velocity_z0p40",
+      "sample_section_name": "crossSection_y0p40",
+      "reference_file": "sommer_2023_t1_liquid_velocity_z0p40.csv",
+      "reference_field": "liquid_velocity_m_per_s",
+      "uncertainty_field": "liquid_velocity_uncertainty_m_per_s",
+      "observable_group": "liquid_velocity_profile",
+      "classification": "experimental benchmark",
+      "plane_coordinate_m": 0.4,
+      "plane_label": "z = 0.40 m",
+      "reference_label": "Sommer et al. RODARE T1 experimental liquid velocity (z = 0.40 m)"
+    }
+  ],
+  "supplemental_experimental_profiles": [
+    {
+      "dataset_id": "sommer_2023_t1_gas_z0p10",
+      "profile_key": "gas_holdup_z0p10",
+      "sample_section_name": "crossSection_y0p10",
+      "reference_file": "sommer_2023_t1_gas_holdup_z0p10.csv",
+      "reference_field": "gas_holdup",
+      "uncertainty_field": "gas_holdup_uncertainty",
+      "observable_group": "gas_holdup_profile",
+      "classification": "experimental benchmark",
+      "plane_coordinate_m": 0.1,
+      "plane_label": "z = 0.10 m",
+      "reference_label": "Sommer et al. RODARE T1 experimental gas holdup (z = 0.10 m)"
+    },
+    {
+      "dataset_id": "sommer_2023_t1_liquid_z0p10",
+      "profile_key": "liquid_velocity_z0p10",
+      "sample_section_name": "crossSection_y0p10",
+      "reference_file": "sommer_2023_t1_liquid_velocity_z0p10.csv",
+      "reference_field": "liquid_velocity_m_per_s",
+      "uncertainty_field": "liquid_velocity_uncertainty_m_per_s",
+      "observable_group": "liquid_velocity_profile",
+      "classification": "experimental benchmark",
+      "plane_coordinate_m": 0.1,
+      "plane_label": "z = 0.10 m",
+      "reference_label": "Sommer et al. RODARE T1 experimental liquid velocity (z = 0.10 m)"
+    }
+  ],
+  "literature_cfd_comparators": [
+    {
+      "dataset_id": "ganguli_2026_gas_z0p25",
+      "profile_key": "ganguli_cfd_gas_holdup_z0p25",
+      "reference_file": "ganguli_2026_fig6_gas_holdup_z0p25.csv",
+      "reference_field": "gas_holdup",
+      "observable_group": "gas_holdup_profile",
+      "classification": "literature CFD comparator",
+      "plane_coordinate_m": 0.25,
+      "plane_label": "z = 0.25 m",
+      "reference_label": "Ganguli et al. (2026) CFD gas-holdup comparator"
+    },
+    {
+      "dataset_id": "ganguli_2026_liquid_z0p25",
+      "profile_key": "ganguli_cfd_liquid_velocity_z0p25",
+      "reference_file": "ganguli_2026_fig6_liquid_velocity_z0p25.csv",
+      "reference_field": "liquid_velocity_m_per_s",
+      "observable_group": "liquid_velocity_profile",
+      "classification": "literature CFD comparator",
+      "plane_coordinate_m": 0.25,
+      "plane_label": "z = 0.25 m",
+      "reference_label": "Ganguli et al. (2026) CFD liquid-velocity comparator"
+    }
+  ],
+  "correlation_anchors": [
+    {
+      "dataset_id": "ganguli_2026_bulk_holdup_correlation",
+      "reference_file": "ganguli_2026_bulk_holdup_reference.csv",
+      "reference_field": "liquid_bed_gas_holdup",
+      "classification": "correlation",
+      "reference_label": "Ganguli et al. (2026) Eq. 24 low-Ug correlation"
+    }
+  ],
+  "secondary_anchors": [
+    {
+      "dataset_id": "pressure_low_frequency_anchor",
+      "classification": "secondary anchor",
+      "reference_file": "dynamic_anchor_provenance.json",
+      "reference_label": "Wall-pressure literature anchor"
+    }
+  ],
+  "reporting_labels": [
+    "experimental benchmark",
+    "literature CFD comparator",
+    "correlation",
+    "secondary anchor"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "dataset_name": "ganguli_2026_rectangular_column_cfd_comparator",
+  "source_classification": "literature CFD comparator",
+  "source_article": {
+    "authors": "Ganguli, Rasaniya, and Maurya",
+    "year": 2026,
+    "journal": "Micromachines",
+    "doi": "10.3390/mi17020191",
+    "title": "Three-Dimensional CFD Simulations for Characterization of a Rectangular Bubble Column with a Unique Gas Distributor Operating at Extremely Low Superficial Gas Velocities"
+  },
+  "datasets": [
+    {
+      "file": "ganguli_2026_bulk_holdup_reference.csv",
+      "observable": "liquid_bed_gas_holdup",
+      "classification": "correlation",
+      "method": "Direct evaluation of Eq. (24) for Ug = 0.002 m/s and hole diameter = 200 um.",
+      "uncertainty_note": "Correlation-based benchmark, not a direct experimental point."
+    },
+    {
+      "file": "ganguli_2026_fig6_gas_holdup_z0p25.csv",
+      "observable": "cross_column_gas_holdup_profile",
+      "classification": "literature CFD comparator",
+      "method": "Manual digitization from Fig. 6(b), z = 0.25 m, Ug = 0.002 m/s, 200 um distributor.",
+      "axis_units": {
+        "x_m": "m",
+        "gas_holdup": "-"
+      },
+      "digitization_uncertainty": {
+        "x_m": 0.0015,
+        "gas_holdup": 0.00025
+      }
+    },
+    {
+      "file": "ganguli_2026_fig6_liquid_velocity_z0p25.csv",
+      "observable": "cross_column_liquid_axial_velocity_profile",
+      "classification": "literature CFD comparator",
+      "method": "Manual digitization from Fig. 6(a), z = 0.25 m, Ug = 0.002 m/s, 200 um distributor.",
+      "axis_units": {
+        "x_m": "m",
+        "liquid_velocity_m_per_s": "m/s"
+      },
+      "digitization_uncertainty": {
+        "x_m": 0.0015,
+        "liquid_velocity_m_per_s": 0.0004
+      }
+    }
+  ],
+  "notes": [
+    "Ganguli et al. (2026) is a CFD study and is retained only as a literature comparator plus correlation anchor.",
+    "The manual profile digitization is intentionally sparse because the published panel is low resolution."
+  ]
+}

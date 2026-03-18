@@ -1,0 +1,29 @@
+Active cited full-text corpus refresh
+==================================
+Active local full-text records: 20
+Holding-only records not counted in the active corpus: 1
+
+Adopted theory families in the active full-text corpus:
+- benchmark foundation: New Methodology for Benchmarking Hydrodynamics in Bubble Column CFD Simulations (2023, PDF)
+- axial dispersion foundation: Current Limitations for Predicting Liquid Dispersion in Bubble Column Reactors Using Computational Fluid Dynamics (2023, PDF)
+- surfactant and contamination foundation: Effects of Surfactants on Bubble-Induced Turbulence (2023, PDF)
+- upper-boundary and statistics: Statistical Analysis of Bubble Parameters from a Model Bubble Column with and without Counter-Current Flow (2024, PDF)
+- force-package relevance: Euler-Euler Simulation of a Bubble Column Flow up to High Gas Fraction (2024, PDF)
+- ROM and Bayesian calibration: Bayesian Calibration of Bubble Size Dynamics Applied to CO2 Gas Fermenters (2025, PDF)
+- upper-boundary treatment: Comparison of Upper Boundary Treatments for Bubble Column Simulations with the Two-Fluid Model (2025, PDF)
+- surfactant and contamination-aware forces: Drag and Interfacial Vorticity of Spherical Bubble Contaminated with Soluble Surfactant (2025, PDF)
+- shape-aware mass transfer: Influence of Bubble Shape on Mass Transfer in Multiphase Media: CFD Analysis of Concentration Gradients (2025, PDF)
+- transport-capable grouped successor: Two-Group Bubble Size Distribution Evolution in Vertical Two-Phase Flow: Mechanistic Model Development and Evaluation in a Tight-Lattice Rod Bundle (2025, PDF)
+- low-Ug rectangular comparator: Numerical Investigation into Effects of Gas Sparger and Horizontal Baffles on Hydrodynamics of Flat Bubble Column (2025, PDF)
+- low-Ug rectangular comparator: The Influence of the Geometric Properties on the Gas Holdup and Phase Surface Area for Single-Orifice Gas Distributors in a Bubble Column (2025, PDF)
+- axial dispersion: Taylor Dispersion of Bubble Swarms Rising in Quiescent Liquid (2025, PDF)
+- mass-transfer review: Updated Review on the Available Methods for Measurement and Prediction of the Mass Transfer Coefficients in Bubble Columns (2025, PDF)
+- ROM and Bayesian calibration: A Physics-Based Reduced-Order Model to Predict Gas Holdup in Bubble Columns (2026, PDF)
+- pressure fluctuation anchoring: Anchoring CFD Models to Real-World Bubble Columns Using Wall Pressure Fluctuations (2026, TXT full text)
+- mass-transfer ratio comparator: Investigation of the Mass Transfer Ratio in a Bubble Column Operated with Various Organic Liquids and Mixtures Under Ambient Conditions (2026, PDF)
+- low-Ug rectangular comparator: Three-Dimensional CFD Simulations for Characterization of a Rectangular Bubble Column with a Unique Gas Distributor Operating at Extremely Low Superficial Gas Velocities (2026, PDF)
+- filtered two-fluid and LES successor: A Two-Equation Subgrid-Scale Model for Euler-Euler Large Eddy Simulation of Two-Phase Flows in Bubble Column Reactors (2026, PDF)
+- reactive and dissolved-species coupling: Integrated Numerical Simulation of Reactive Bubble Columns: A Coupled Approach with OpenFOAM and PhreeqC (2025, TXT full text)
+
+Holding-only records excluded from the active full-text corpus:
+- A Filtering Approach for Applying the Two-Fluid Model to Gas-Liquid Flows on High-Resolution Grids (2024): HTML snapshot only; not counted as active full text.

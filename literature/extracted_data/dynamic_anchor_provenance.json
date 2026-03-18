@@ -1,0 +1,16 @@
+{
+  "dataset_name": "dynamic_secondary_anchors",
+  "source_classification": "secondary anchor",
+  "notes": [
+    "No direct benchmark wall-pressure trace exists for the retained operating point.",
+    "Pressure remains a secondary low-frequency hydrodynamic anchor and is capped so it cannot overturn stronger direct-profile evidence."
+  ],
+  "source_articles": [
+    {
+      "authors": "Kumar and Ranade",
+      "year": 2026,
+      "doi": "10.1021/acsengineeringau.5c00090",
+      "title": "Anchoring CFD Models to Real-World Bubble Columns Using Wall Pressure Fluctuations"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "dataset_name": "legacy_air_water_global_gas_holdup_reference",
+  "source_classification": "retired legacy placeholder",
+  "notes": [
+    "Retained only so the audit can detect stale references to the retired whole-domain global-gas-holdup chain.",
+    "This file must not be used as an active validation source."
+  ]
+}

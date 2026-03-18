@@ -1,0 +1,22 @@
+EXE_INC = \
+    -I$(WM_PROJECT_DIR)/src/OpenFOAM/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/finiteVolume/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/meshTools/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/physicalProperties/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/thermophysicalModels/basic/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/thermophysicalModels/specie/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/twoPhaseModels/compressibleTwoPhases/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/twoPhaseModels/twoPhaseMixture/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/sampling/lnInclude \
+    -I$(WM_PROJECT_DIR)/applications/modules/multiphaseEuler/lnInclude \
+    -I$(WM_PROJECT_DIR)/applications/modules/multiphaseEuler/phaseSystem/lnInclude \
+    -I$(WM_PROJECT_DIR)/applications/modules/multiphaseEuler/phaseSystem/interfacialModels \
+    -I$(WM_PROJECT_DIR)/applications/modules/multiphaseEuler/phaseSystem/interfacialModels/dragModels/dispersedDragModel \
+    -I$(WM_PROJECT_DIR)/applications/modules/multiphaseEuler/phaseSystem/interfacialModels/dragModels/dragModel
+
+LIB_LIBS = \
+    -lmultiphaseEuler \
+    -lfiniteVolume \
+    -lmeshTools \
+    -lsampling \
+    -lOpenFOAM

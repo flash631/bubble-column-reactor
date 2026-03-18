@@ -1,0 +1,72 @@
+methods:
+  - id: method_01
+    name: URCAPA-FB-RDMC
+    category: adaptive_closure_search
+    status: active
+    cost: low
+    implementation:
+      phase_modes: [monodisperse, fixed_poly2, fixed_poly3, pbm_smoke_only]
+      drag_candidates: [IshiiZuber]
+      lift_candidates: [none, constantCoefficient]
+      lift_coeff_candidates: [0.08, 0.10]
+      turbulent_dispersion_candidates: [none, Burns]
+      turbulent_dispersion_sigma_candidates: [0.5, 1.0]
+      mobility_correction_candidates: [0.0, 0.5, 0.85]
+      virtual_mass_candidates: [none]
+      monodisperse_bubble_diameter_candidates_m: [0.0030, 0.00325, 0.0035]
+      fixed_poly3_diameter_sets_m:
+        - [0.0027, 0.00325, 0.00385]
+      fixed_poly3_fraction_sets:
+        - [0.1372, 0.5875, 0.2753]
+      distributor_hole_diameter_m: 0.0002
+      superficial_gas_velocity_m_per_s: 0.002
+      startup_ramp_s: 1.0
+      startup_delta_t_s: 0.0005
+      production_delta_t_s: 0.005
+      dynamic_probe_interval_s: 0.05
+    objective:
+      primary: minimize the weighted dynamic response score with startup and cost penalties
+      score_definition: >
+        J_dyn = 0.20*bulk_holdup_relative_error
+          + 0.16*gas_profile_integrated_error
+          + 0.16*liquid_velocity_integrated_error
+          + 0.14*pressure_anchor_error
+          + 0.08*hydrodynamic_frequency_mismatch
+          + 0.06*pressure_plume_correlation_penalty
+          + 0.04*pressure_symmetry_error
+          + 0.05*stationarity_penalty
+          + 0.05*startup_penalty
+          + 0.02*courant_penalty
+          + 0.04*runtime_penalty
+          + boundedness_penalty
+      response_vector:
+        - corrected_liquid_bed_gas_holdup
+        - gas_holdup_profile_at_z_0p25_m
+        - liquid_axial_velocity_profile_at_z_0p25_m
+        - pressure_anchor_error
+        - hydrodynamic_pressure_frequency
+        - plume_frequency
+        - pressure_plume_correlation_penalty
+        - pressure_symmetry_error
+        - stationarity_relative_drift
+        - startup_penalty
+        - boundedness_penalty
+        - runtime_penalty
+      calibration_philosophy:
+        search_strategy: sequential_low_dimensional_screen_then_thin3d_calibration
+        stationarity_priority: averaging_window_quality_before_outlet_tuning
+        pressure_anchor_mode: semi_empirical_self_consistency_if_no_direct_pressure_trace
+        mobility_correction_role: bounded deformation and contamination sensitivity on class-wise interfacial-force terms
+  - id: method_02
+    name: hydrodynamics_conditioned_shape_aware_mass_transfer_surrogate
+    category: postprocessed_mass_transfer_upgrade
+    status: active
+    cost: low
+    implementation:
+      axial_zones_m: [0.00, 0.25, 0.50]
+      k_l_models: [higbie, froessling]
+      deformation_correction: eotvos_based_aspect_ratio_proxy
+      interfacial_area_basis: d32_from_active_bubble_representation
+      hydrodynamic_input: selected_best_run
+    objective:
+      primary: compare kLa sensitivity to hydrodynamic bubble-size, slip, and shape corrections

@@ -1,0 +1,18 @@
+project:
+  name: bubble_column_reactor
+  current_stage: low_fidelity_only
+  solver_selection:
+    preferred_path: "foamRun -solver multiphaseEuler"
+    fallback_path: twoPhaseEulerFoam
+    rationale: >
+      OpenFOAM 13 ships the modular multiphaseEuler route together with several
+      bubble-column tutorials, so the workflow is anchored to the current OF13
+      installation rather than a legacy-only solver path.
+  environment_note: >
+    OpenFOAM 13 startup requires ZSH_NAME to be seeded before strict nounset mode.
+validation:
+  primary_observable: global_gas_holdup
+  benchmark_dataset: literature/extracted_data/air_water_global_gas_holdup_reference.csv
+automation:
+  max_cores: 8
+  detached_process_policy: single_pid_file_only
